@@ -1,0 +1,33 @@
+[
+  {
+    "company": "Example Robotics Ltd",
+    "title": "Graduate Packaging Engineer",
+    "family": "packaging",
+    "location": "Example City",
+    "work_mode": "onsite",
+    "seniority": "graduate",
+    "cohort": "2027",
+    "source": "my-campus-feed",
+    "source_url": "https://portal.example.test/jobs/list?view=demo",
+    "apply_url": "https://careers.example.test/jobs/12345",
+    "deadline": "2099-12-31",
+    "priority": "P1",
+    "resume_variant": "packaging",
+    "next_action": "Verify still open; apply manually with policy approval",
+    "notes": "PLACEHOLDER ROW demonstrating the normalized lead format."
+  },
+  {
+    "company": "Example Cloud AI Ltd",
+    "title": "Associate Solutions Engineer",
+    "family": "ai_app",
+    "location": "Example City",
+    "cohort": "2027",
+    "source": "ai-discovery",
+    "source_url": "https://careers.example.test/campus",
+    "apply_url": "https://careers.example.test/campus/role/987",
+    "deadline": "unknown",
+    "priority": "P2",
+    "resume_variant": "ai",
+    "notes": "PLACEHOLDER ROW; verify eligibility from the official job page before applying."
+  }
+]

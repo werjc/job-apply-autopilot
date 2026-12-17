@@ -1,0 +1,35 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Compile Python tools
+        run: python -m py_compile scripts/*.py
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Privacy and secret scan
+        run: python scripts/privacy_scan.py . --extended
+      - name: Check JavaScript syntax and CLI help
+        run: |
+          node --check scripts/cdp.mjs
+          node --check scripts/page-probe.js
+          node scripts/cdp.mjs --help > /dev/null

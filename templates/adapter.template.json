@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "ats-example-placeholder",
+  "display_name": "[ATS or company public name]",
+  "verified_on": "YYYY-MM-DD",
+  "scope": "Pages/hosts actually verified; what is not covered.",
+  "match": {
+    "host_suffixes": ["careers.example.test"],
+    "path_prefixes": ["/campus/"],
+    "dom_fingerprints": ["[data-testid=apply-form]"],
+    "negative_fingerprints": []
+  },
+  "login": {
+    "detect_logged_in": ["selector-or-visible-text"],
+    "methods": ["existing_session", "email_otp", "qr", "sms"],
+    "notes": "Observed login quirks only; no credentials."
+  },
+  "form": {
+    "container_selectors": ["form"],
+    "field_selectors": ["[data-field]"],
+    "label_strategy": "label-for | aria | preceding-text | nearest-container",
+    "upload_selectors": {
+      "resume": ["input[type=file][accept*=pdf]"],
+      "photo": [],
+      "attachments": []
+    }
+  },
+  "controls": {
+    "text": "focus via CSS selector, then trusted Input.insertText; verify visible value",
+    "select": "scrollIntoView -> live rect -> trusted click -> read panel -> exact option -> optional confirm -> read back",
+    "radio": "trusted click; verify checked state/class",
+    "checkbox": "trusted click; verify checked value; required confirm if needed",
+    "date": "open -> detect year/month layout -> select year/month/day -> read back",
+    "cascader": "expand level by level; click leaf icon/checkbox; confirm; read complete path",
+    "multiselect": "real click or component handler fallback; verify selected classes; confirm",
+    "upload": "DOM.setFileInputFiles; verify visible filename and error cleared"
+  },
+  "submit": {
+    "privacy_selectors": [],
+    "preview_button_texts": ["Preview", "预览"],
+    "confirm_button_texts": ["Submit", "确认提交"],
+    "verification": "none | human_captcha | sms | email",
+    "success_url_patterns": [],
+    "success_text_patterns": ["application submitted"],
+    "submission_id_hint": "query parameter or page id pattern"
+  },
+  "evidence": {
+    "delivery_record_urls": [],
+    "receipt_senders": [],
+    "receipt_subject_patterns": []
+  },
+  "pitfalls": [
+    "Record a concrete failed attempt and the fix; do not store personal data."
+  ]
+}

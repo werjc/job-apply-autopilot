@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "auto_submit": false,
+  "allow_email_otp_autoread": false,
+  "allow_sensitive_autofill": false,
+  "sensitive_fields": [
+    "national_id",
+    "passport",
+    "bank_card",
+    "password",
+    "emergency_contact",
+    "family_members",
+    "medical_or_health",
+    "criminal_record",
+    "salary_history"
+  ],
+  "daily_limit": 5,
+  "max_attempts_per_field": 2,
+  "fill_unknown_required": "stop_for_user",
+  "on_captcha": "ask_user",
+  "on_login_required": "use_session_then_email_otp_if_allowed_else_ask_user",
+  "on_failure": "record_and_continue_next_if_batch",
+  "require_visible_evidence": true,
+  "retain_screenshots": false,
+  "notes": "Change only with user's explicit instruction. auto_submit=true applies to the authorized batch and can be overridden by a per-run user instruction. Sensitive fields are handled only when the user explicitly authorizes them and supplies values in the private workspace; passwords/tokens never belong here."
+}

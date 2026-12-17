@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "answers": {
+    "gender": "__SET_LOCALLY__",
+    "ethnicity": "__SET_LOCALLY__",
+    "political_status": "__SET_LOCALLY__",
+    "birth_date": "YYYY-MM-DD",
+    "native_place": "__SET_LOCALLY__",
+    "source_of_student_origin": "__SET_LOCALLY__",
+    "hukou_location": "__SET_LOCALLY__",
+    "current_residence": "__SET_LOCALLY__",
+    "expected_role": "__SET_LOCALLY__",
+    "expected_salary": "__SET_LOCALLY__",
+    "expected_work_cities": [],
+    "accept_reassignment": "UNKNOWN",
+    "accept_business_travel": "UNKNOWN",
+    "available_from": "UNKNOWN",
+    "english_level": "__SET_LOCALLY__",
+    "computer_skill": "__SET_LOCALLY__",
+    "referral": "none",
+    "relatives_at_company": "no",
+    "emergency_contact": {
+      "sensitive": true,
+      "name": "__SET_LOCALLY__",
+      "relationship": "__SET_LOCALLY__",
+      "phone": "__SET_LOCALLY__"
+    },
+    "national_id": {
+      "sensitive": true,
+      "value": "__SET_LOCALLY__"
+    },
+    "siblings": {
+      "count": "UNKNOWN",
+      "ranking": "UNKNOWN"
+    },
+    "self_evaluation": {
+      "sensitive": false,
+      "variants": {
+        "general": "__SET_LOCALLY__"
+      }
+    }
+  },
+  "notes": "Keys are canonical field names. Add your own normalized keys or an optional answers_overlay.json for site-specific labels. Never put real answers in this template in the public repo; autopilot.py init copies it to your private workspace."
+}

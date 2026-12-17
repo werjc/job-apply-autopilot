@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "candidate": {
+    "full_name": "__SET_LOCALLY__",
+    "gender": "__SET_LOCALLY__",
+    "birth_date": "YYYY-MM-DD",
+    "citizenship": "__SET_LOCALLY__",
+    "email": "__SET_LOCALLY__",
+    "phone": "__SET_LOCALLY__",
+    "current_location": "__SET_LOCALLY__"
+  },
+  "education": [
+    {
+      "school": "__SET_LOCALLY__",
+      "college_or_faculty": "__SET_LOCALLY__",
+      "major": "__SET_LOCALLY__",
+      "degree": "__SET_LOCALLY__",
+      "start": "YYYY-MM",
+      "end": "YYYY-MM",
+      "study_mode": "__SET_LOCALLY__",
+      "gpa": "UNKNOWN",
+      "rank": "UNKNOWN",
+      "courses": []
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "name": "__SET_LOCALLY__",
+      "period": "YYYY-MM to YYYY-MM",
+      "role": "__SET_LOCALLY__",
+      "team_size": "__SET_LOCALLY__",
+      "technologies": [],
+      "achievements": [],
+      "evidence": []
+    }
+  ],
+  "skills": [],
+  "certificates": [],
+  "awards_and_competitions": [],
+  "preferences": {
+    "target_cohort": "YYYY",
+    "target_role_families": [],
+    "locations": [],
+    "work_modes": [],
+    "expected_salary": "UNKNOWN",
+    "available_from": "UNKNOWN",
+    "relocate": "UNKNOWN",
+    "accept_reassignment": "UNKNOWN"
+  },
+  "resume_variants": {
+    "default": {
+      "path": "materials/<YOUR_RESUME>.pdf",
+      "target_family": "default",
+      "updated_at": "YYYY-MM-DD"
+    }
+  },
+  "attachments": {
+    "photo": "materials/<YOUR_PHOTO>.jpg",
+    "transcript": "UNKNOWN",
+    "cet4": "UNKNOWN"
+  },
+  "notes": "Fill only true facts. Keep every real value in this private workspace only; never copy this filled file to a public repository."
+}
